@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  font-size: 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f7f9;
+  color: #111827;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 4rem clamp(1.5rem, 4vw, 4rem);
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: clamp(1.5rem, 3.5vw, 3rem);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.subtitle {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.code-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.code-list dt {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.code-list dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #111827;
+}
+
+.notes {
+  background: rgba(37, 99, 235, 0.08);
+  border-radius: 18px;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+}
+
+.notes h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  color: #1d4ed8;
+}
+
+.notes ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.notes li {
+  line-height: 1.5;
+  color: #1f2937;
+}
